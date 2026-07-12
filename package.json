@@ -1,0 +1,24 @@
+{
+  "name": "commerceflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CommerceFlow Monorepo - An enterprise commerce orchestration and automation platform",
+  "packageManager": "pnpm@9.1.0",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "clean": "turbo run clean && rimraf node_modules",
+    "db:generate": "turbo run db:generate",
+    "db:migrate": "turbo run db:migrate",
+    "db:seed": "turbo run db:seed"
+  },
+  "devDependencies": {
+    "@prisma/client": "^5.22.0",
+    "prisma": "^5.22.0",
+    "rimraf": "^5.0.7",
+    "turbo": "^2.0.4",
+    "typescript": "^5.4.5"
+  }
+}
