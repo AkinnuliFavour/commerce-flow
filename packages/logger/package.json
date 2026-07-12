@@ -1,0 +1,19 @@
+{
+  "name": "@commerceflow/logger",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "pino": "^9.1.0",
+    "pino-pretty": "^11.0.0"
+  },
+  "devDependencies": {
+    "@commerceflow/tsconfig": "workspace:*",
+    "@types/node": "^20.12.7"
+  }
+}

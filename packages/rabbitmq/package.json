@@ -1,0 +1,19 @@
+{
+  "name": "@commerceflow/rabbitmq",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.4",
+    "@commerceflow/logger": "workspace:*"
+  },
+  "devDependencies": {
+    "@commerceflow/tsconfig": "workspace:*",
+    "@types/amqplib": "^0.10.5"
+  }
+}
